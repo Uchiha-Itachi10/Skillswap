@@ -1,0 +1,7 @@
+MONGO_URI=mongodb+srv://harisai2001:project123@cluster0.ho3agkt.mongodb.net/skillswap?retryWrites=true&w=majority
+JWT_SECRET=skillswap_hari_secret_2026_xK9mP2vL
+JWT_EXPIRE=7d
+STRIPE_SECRET_KEY=sk_test_placeholder
+STRIPE_WEBHOOK_SECRET=whsec_placeholder
+PORT=5000
+NODE_ENV=development
