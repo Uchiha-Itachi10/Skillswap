@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState, useEffect, Suspense } from "react";
 import { useSearchParams } from "next/navigation";
 import SkillCard from "../../components/SkillCard";
 import api from "../../lib/api";
@@ -23,6 +23,14 @@ const CATEGORIES = [
 const LEVELS = ["All", "Beginner", "Intermediate", "Advanced", "Expert"];
 
 export default function SkillsPage() {
+  return (
+    <Suspense fallback={<div className="text-center py-16 text-gray-400">Loading...</div>}>
+      <SkillsContent />
+    </Suspense>
+  );
+}
+
+function SkillsContent() {
   const searchParams = useSearchParams();
   const [skills, setSkills] = useState([]);
   const [loading, setLoading] = useState(true);
